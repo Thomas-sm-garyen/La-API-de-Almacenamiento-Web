@@ -1,0 +1,180 @@
+/* Importación de Fuentes desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400&family=Russo+One&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fafafa;
+    color: #222222;
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-family: 'Russo One', sans-serif;
+    letter-spacing: 0.5px;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #111111;
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    color: #333333;
+}
+section {
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+section div {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #666666;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    background-color: #fff;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #000000;
+}
+
+button#btn-agg {
+    width: 100%;
+    background-color: #0004e0;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button#btn-agg:hover {
+    background-color: #333333;
+}
+
+
+#total-dia h3, 
+#total-mes h3 {
+    font-size: 0.95rem;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+#total-dia span, 
+#total-mes span {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    float: right;
+}
+
+
+section ul li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    padding: 6px 0;
+    color: #555555;
+}
+
+section ul li span {
+    font-weight: 600;
+    color: #000000;
+}
+
+
+.gasto-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.gasto-item:last-child {
+    border-bottom: none;
+}
+
+.gasto-info strong {
+    display: block;
+    font-size: 0.9rem;
+    color: #111111;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    color: #666666;
+    background-color: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-top: 2px;
+}
+
+.gasto-info small {
+    display: block;
+    font-size: 0.7rem;
+    color: #999999;
+}
+
+.gasto-monto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gasto-monto span {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.gasto-monto button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.8rem;
+    opacity: 0.5;
+}
+
+.gasto-monto button:hover {
+    opacity: 1;
+}

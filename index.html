@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App de Gastos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Registro de Gastos</h1>
+    
+    <section>
+        <div>
+            <label for="descripcion">Descripción</label>
+            <input type="text" id="descripcion">
+        </div>
+        
+        <div>
+            <label for="monto">Monto</label>
+            <input type="number" id="monto">
+        </div>
+
+        <div>
+            <label for="categoria">Categoría</label>
+            <select id="categoria">
+                <option value="Comida">Comida</option>
+                <option value="Transporte">Transporte</option>
+                <option value="Servicios">Servicios</option>
+                <option value="Entretenimiento">Entretenimiento</option>
+                <option value="Otros">Otros</option>
+            </select>
+        </div>
+        
+        <button id="btn-agg" type="button">Agregar gasto</button>
+    </section>
+
+    <section>
+        <div>
+            <h3>Total de Hoy: <span id="total-dia">$0</span></h3>
+        </div>
+
+        <div>
+            <h3>Total del mes: <span id="total-mes">$0</span></h3>
+        </div>
+
+        <div>
+            <h2>Totales por categoría:</h2>
+            <ul>
+                <li>Comida: <span id="total-comida">$0</span></li>
+                <li>Transporte: <span id="total-transporte">$0</span></li>
+                <li>Entretenimiento: <span id="total-entretenimiento">$0</span></li>
+                <li>Servicios: <span id="total-servicios">$0</span></li>
+                <li>Otros: <span id="total-otros">$0</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Lista de gastos</h2>
+        <ul id="lista-gastos">
+            <!-- aqui va JS -->
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
